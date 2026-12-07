@@ -25,7 +25,7 @@ public:
     explicit TeachingAssistant(int id) : Person(id), Student(id), Employee(id) {}
     void display() const {
         cout << "Shared Person ID: " << getId() << '\n';
-        Student::role();   // Scope resolution chooses which method to call.
+        Student::role();
         Employee::role();
     }
 };
