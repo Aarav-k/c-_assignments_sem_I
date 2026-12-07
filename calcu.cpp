@@ -70,7 +70,7 @@ normalize();
 
 Distance operator+(const Distance &d) {
       Distance result;
-      result.feet = feet + d.inches;
+      result.feet = feet + d.feet;
       result.inches = inches + d.inches;
       result.normalize();
 return result;
